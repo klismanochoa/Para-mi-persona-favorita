@@ -1,0 +1,61 @@
+< !DOCTYPE html>
+    <html lang="es">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Para Mi Persona Favorita</title>
+        <link rel="stylesheet" href="style.css">
+        <link
+            href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Poppins:wght@300;600&family=JetBrains+Mono&display=swap"
+            rel="stylesheet">
+    </head>
+
+    <body>
+
+        <div id="terminal" class="terminal">
+            <div id="terminal-content"></div>
+            <span class="cursor">_</span>
+        </div>
+
+        <div id="main-content" class="hidden">
+            <canvas id="canvas-hearts"></canvas>
+            <div class="glass-card">
+                <h1 class="gradient-text">Te Amo</h1>
+                <p class="message">
+                    "Estoy orgulloso de ti y te amo cada día mucho más."
+                </p>
+                <div id="counter">
+                    <p>Llevamos juntos:</p>
+                    <div id="timer">00d 00h 00m 00s</div>
+                </div>
+                <button id="showLetterBtn" class="btn-primary">Leer mi carta</button>
+            </div>
+        </div>
+
+        <div id="letter-modal" class="letter-overlay hidden">
+            <div class="letter-paper">
+                <button id="closeLetter" class="close-btn">&times;</button>
+                <div class="letter-content">
+                    <h3 class="handwritten-title">Mi amor,</h3>
+                    <p class="handwritten-text">
+                        Te escribo esta carta de la manera que se hacerlo disculpa los errores ortograficos, eres el amor de mi vida
+                        desde el dia que te conoci siempre quise que fueras tu la mujer que me acompañara, no me veo sin
+                        ti y siempre que sueño con el futuro me emociona porwue quiero compartirlo contigo te amo con
+                        todas tus virtudes y defectos y te amo tal cual como eres, disculpame por mis errores trato de
+                        hacerte feliz siempre y doy mi mayor esfuerzo para que sepas que te amo de todas las maneras
+                        posibles gracias por enseñarme que si se puede tener un amor bonito, puro, sano y verdadero
+                        espero que sigamos creciendo y aprendiendo juntos y en el futuro recrodemos todo con risas y
+                        tengamos lindas historias por contar TE AMO. no es la carta mas larga ni la mas romantica pero esta hecho con amor es mi primera vez que miedo
+
+                        ¡Eres increíble!
+                    </p>
+                    <p class="signature">Siempre tuyo, <br> klisman</p>
+                </div>
+            </div>
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+
+    </html>
